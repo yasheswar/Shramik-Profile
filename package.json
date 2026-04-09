@@ -8,6 +8,7 @@
     "dev:api": "node backend/server.js",
     "dev:web": "vite",
     "build": "vite build",
+    "start": "vite preview --host 0.0.0.0 --port $PORT",
     "lint": "eslint .",
     "preview": "vite preview",
     "start:api": "node backend/server.js"
